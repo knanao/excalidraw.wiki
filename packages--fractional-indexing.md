@@ -29,7 +29,7 @@ Element z-order lives in `packages/element/src/fractionalIndex.ts`, which is whe
 
 The design comment at the top of the file (`packages/element/src/fractionalIndex.ts:11-24`) spells out the intent: array order is the fast path for z-index actions, while the fractional indices matter for reconciliation, undo/redo, and incremental APIs, because ordering by key doesn't require knowing the whole array.
 
-For how `index` fits on `ExcalidrawElement` itself, see the [element model](element/element-model.md).
+For how `index` fits on `ExcalidrawElement` itself, see the [element model](packages--element--element-model).
 
 ## Key source files
 

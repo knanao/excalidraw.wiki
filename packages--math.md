@@ -34,6 +34,6 @@ Every geometric question in the codebase — does this pointer hit that shape, h
 - `@excalidraw/element` is the main consumer: hit-testing and bounds (`packages/element/src/collision.ts`, `packages/element/src/distance.ts`, `packages/element/src/bounds.ts`), resizing (`packages/element/src/resizeElements.ts`), arrow routing (`packages/element/src/elbowArrow.ts`, `packages/element/src/arrows/focus.ts`, `packages/element/src/heading.ts`), the linear element editor (`packages/element/src/linearElementEditor.ts`), shape conversion (`packages/element/src/convertToShape.ts`), flowchart layout
 - The editor's charts (`packages/excalidraw/charts/`) build their geometry with `pointFrom` and `LocalPoint`
 - `@excalidraw/common` itself imports the numeric helpers (`clamp`, `average`, `degreesToRadians`) and point constructors (`packages/common/src/points.ts`, `packages/common/src/colors.ts`, `packages/common/src/utils.ts`)
-- Rendering code reaches the geometry through the element package's caches (`ShapeCache`, `packages/element/src/renderElement.ts`) — see [rendering](excalidraw/rendering.md)
+- Rendering code reaches the geometry through the element package's caches (`ShapeCache`, `packages/element/src/renderElement.ts`) — see [rendering](packages--excalidraw--rendering)
 
 The package's position in the dependency graph, and the history of its extraction (Sep 2024), are in the [packages overview](packages).

@@ -50,8 +50,8 @@ The packages were carved out of the original single-package repo in waves, and t
 
 ## Package pages
 
-- [Editor (`@excalidraw/excalidraw`)](excalidraw/index.md) — the npm package: architecture, state, rendering, tools, data, fonts
-- [Element](element/index.md) — the element data model, store, transforms, binding, and rendering cache
+- [Editor (`@excalidraw/excalidraw`)](packages--excalidraw) — the npm package: architecture, state, rendering, tools, data, fonts
+- [Element](packages--element) — the element data model, store, transforms, binding, and rendering cache
 - [Common](packages--common) — constants, general utilities, colors, event bus, device interface
 - [Math](packages--math) — pure 2D geometry toolkit
 - [Utils](packages--utils) — the public export façade (`exportToBlob`, `exportToSvg`, `exportToClipboard`)
